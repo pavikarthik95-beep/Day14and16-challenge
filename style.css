@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #8EC5FC, #E0C3FC);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.todo-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.todo-input input {
+    flex: 1;
+    padding: 12px 14px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.todo-input input:focus {
+    border-color: #8EC5FC;
+}
+
+.todo-input button {
+    background: #6C63FF;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.todo-input button:hover {
+    background: #5548e2;
+}
+
+#todoList {
+    list-style: none;
+}
+
+.todo-item {
+    background: #f5f5f5;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #6C63FF;
+    transition: 0.25s;
+}
+
+.todo-item.completed {
+    background: #d4ffd4;
+    text-decoration: line-through;
+    border-left: 5px solid #31b731;
+}
+
+.todo-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: #00bcd4;
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.edit-btn:hover {
+    opacity: 0.8;
+}
+
+.delete-btn {
+    background: #ff4d4d;
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.delete-btn:hover {
+    background: #d93636;
+}
+
+.complete-btn {
+    background: #4caf50;
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.complete-btn:hover {
+    background: #3d8f42;
+}
